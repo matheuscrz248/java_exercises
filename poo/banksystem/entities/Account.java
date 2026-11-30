@@ -35,7 +35,8 @@ public class Account {
     }
 
     public void printHistory() {
-        System.out.println("\nOperation history:");
+        System.out.printf("%nAccount: %s%n", name);
+        System.out.println("Operation history:");
 
         for (String h : historyList) {
             System.out.println("\n===================================");
