@@ -96,6 +96,7 @@ java_exercises/
     ├── personbasics              # Person class with attributes, methods and objects
     ├── personconstructors        # Person class with constructor
     ├── postandcomment            # Posts and comments with StringBuilder, lists and dates
+    ├── duplicatenames            # Check the number of students with SetMap
     ├── shapes                    # Circle, Rectangle and Triangle classes with polymorphism
     ├── staticmodifier            # CurrencyConverter class with static and instance attributes
     ├── student                   # Student class with score tracking and approval check
