@@ -86,6 +86,7 @@ java_exercises/
     │                               Composition, Default Method, Facade, Strategy and Singleton
     ├── boarding_house            # Room rental system with occupancy validation and arrays
     ├── contractprocessing        # Contract Processing with Interfaces and Dependency Injection
+    ├── duplicatenames            # Check the number of students with Set
     ├── emailsms                  # Order notification system using Interface, Dependency Injection,
     │                               Inversion of Control (IoC), Composition and Default Method.
     ├── individualcompany         # Abstract class and abstract method
@@ -96,7 +97,6 @@ java_exercises/
     ├── personbasics              # Person class with attributes, methods and objects
     ├── personconstructors        # Person class with constructor
     ├── postandcomment            # Posts and comments with StringBuilder, lists and dates
-    ├── duplicatenames            # Check the number of students with SetMap
     ├── shapes                    # Circle, Rectangle and Triangle classes with polymorphism
     ├── staticmodifier            # CurrencyConverter class with static and instance attributes
     ├── student                   # Student class with score tracking and approval check
