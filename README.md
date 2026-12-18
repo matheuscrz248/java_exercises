@@ -87,6 +87,7 @@ java_exercises/
     ├── boarding_house            # Room rental system with occupancy validation and arrays
     ├── contractprocessing        # Contract Processing with Interfaces and Dependency Injection
     ├── duplicatenames            # Check the number of students with Set
+    ├── election                  # Calculate total votes for each candidate with LinkedHashMap and Map
     ├── emailsms                  # Order notification system using Interface, Dependency Injection,
     │                               Inversion of Control (IoC), Composition and Default Method.
     ├── individualcompany         # Abstract class and abstract method
